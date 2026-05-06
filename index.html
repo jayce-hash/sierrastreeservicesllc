@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sierra's Tree Services LLC | Dallas–Fort Worth</title>
+    <title>Old Time Tree Service | Connecticut & Massachusetts</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
@@ -15,8 +15,8 @@
             --sage: #7aab6d;
             --cream: #f5f0e8;
             --sand: #e8dfc8;
-            --charcoal: #1c1c1c;
-            --mid: #6b6b6b;
+            --charcoal: #111111;
+            --mid: #2a2a2a;
             --white: #ffffff;
         }
 
@@ -42,23 +42,27 @@
             justify-content: space-between;
             align-items: center;
             padding: 20px 48px;
-            background: rgba(26, 26, 26, 0.0);
+            background: rgba(17, 17, 17, 0.0);
             backdrop-filter: blur(0px);
             transition: background 0.4s, backdrop-filter 0.4s;
         }
 
         nav.scrolled {
-            background: rgba(28, 28, 28, 0.96);
+            background: rgba(17, 17, 17, 0.96);
             backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
         }
 
         .nav-logo {
             font-family: 'Playfair Display', serif;
-            font-size: 1.1rem;
+            font-size: 1.2rem;
             font-weight: 700;
             letter-spacing: 0.05em;
             color: var(--white);
             text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
 
         .nav-logo span {
@@ -69,6 +73,7 @@
             display: flex;
             gap: 36px;
             list-style: none;
+            align-items: center;
         }
 
         .nav-links a {
@@ -111,6 +116,7 @@
             background-position: center 30%;
             transform: scale(1.04);
             animation: heroZoom 12s ease-out forwards;
+            filter: grayscale(20%) brightness(0.8);
         }
 
         @keyframes heroZoom {
@@ -122,9 +128,9 @@
             inset: 0;
             background: linear-gradient(
                 to top,
-                rgba(16,20,14,0.97) 0%,
-                rgba(16,20,14,0.6) 45%,
-                rgba(16,20,14,0.2) 100%
+                rgba(17,17,17,1) 0%,
+                rgba(17,17,17,0.7) 45%,
+                rgba(17,17,17,0.2) 100%
             );
         }
 
@@ -153,7 +159,7 @@
             font-weight: 900;
             line-height: 1.0;
             color: var(--white);
-            max-width: 800px;
+            max-width: 900px;
             margin-bottom: 28px;
             opacity: 0;
             animation: fadeUp 0.8s 0.5s ease forwards;
@@ -168,7 +174,7 @@
             font-size: 1.1rem;
             font-weight: 300;
             color: rgba(255,255,255,0.7);
-            max-width: 480px;
+            max-width: 540px;
             line-height: 1.7;
             margin-bottom: 40px;
             opacity: 0;
@@ -280,9 +286,9 @@
         }
 
         .mission-img {
-            background-image: url('https://sierrastreeservicesllc.com/images/homePage/islandPhoto.jpg');
+            background-image: url('https://images.unsplash.com/photo-1610486806950-ec2251a31d4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
             background-size: cover;
-            background-position: center top;
+            background-position: center;
             position: relative;
         }
 
@@ -290,7 +296,7 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: linear-gradient(to right, transparent 60%, var(--charcoal));
+            background: linear-gradient(to right, transparent 50%, var(--charcoal));
         }
 
         .mission-text {
@@ -336,7 +342,7 @@
 
         /* ── SERVICES ── */
         #services {
-            background: #161616;
+            background: var(--mid);
             padding: 100px 48px;
         }
 
@@ -357,7 +363,7 @@
             font-size: 1rem;
             color: rgba(245,240,232,0.5);
             font-weight: 300;
-            max-width: 480px;
+            max-width: 520px;
             margin: 0 auto;
             line-height: 1.7;
         }
@@ -372,7 +378,7 @@
 
         .service-card {
             position: relative;
-            background: #1e1e1e;
+            background: var(--charcoal);
             padding: 48px 36px;
             overflow: hidden;
             transition: transform 0.3s;
@@ -430,57 +436,57 @@
             line-height: 1.75;
         }
 
-        /* ── GALLERY STRIP ── */
-        #gallery {
+        /* ── REVIEWS ── */
+        #reviews {
             padding: 100px 48px;
             background: var(--charcoal);
         }
 
-        .gallery-grid {
+        .reviews-grid {
             display: grid;
-            grid-template-columns: 2fr 1fr 1fr;
-            grid-template-rows: 280px 280px;
-            gap: 4px;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
             max-width: 1200px;
             margin: 0 auto;
         }
 
-        .gallery-cell {
-            overflow: hidden;
+        .review-card {
+            background: var(--mid);
+            padding: 40px;
+            border-top: 3px solid var(--sage);
             position: relative;
         }
 
-        .gallery-cell:first-child {
-            grid-row: span 2;
+        .stars {
+            color: #f5c518;
+            font-size: 1.2rem;
+            margin-bottom: 16px;
+            letter-spacing: 2px;
         }
 
-        .gallery-cell img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.6s ease;
-            filter: brightness(0.85);
+        .review-text {
+            font-size: 0.95rem;
+            font-weight: 300;
+            line-height: 1.8;
+            color: rgba(245,240,232,0.8);
+            margin-bottom: 24px;
+            font-style: italic;
         }
 
-        .gallery-cell:hover img {
-            transform: scale(1.05);
-            filter: brightness(1);
+        .review-author {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--sage);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
         }
-
-        .gallery-cell .overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to top, rgba(26,58,31,0.6) 0%, transparent 60%);
-            opacity: 0;
-            transition: opacity 0.3s;
-        }
-
-        .gallery-cell:hover .overlay { opacity: 1; }
 
         /* ── CONTACT ── */
         #contact {
             background: var(--forest);
             padding: 100px 48px;
+            position: relative;
         }
 
         .contact-grid {
@@ -507,6 +513,7 @@
             color: rgba(245,240,232,0.65);
             line-height: 1.8;
             margin-bottom: 40px;
+            max-width: 440px;
         }
 
         .contact-detail {
@@ -548,7 +555,7 @@
         }
 
         .contact-detail-value {
-            font-size: 0.95rem;
+            font-size: 1.1rem;
             font-weight: 500;
             color: var(--cream);
             text-decoration: none;
@@ -594,7 +601,6 @@
         }
 
         .form-input:focus { border-color: var(--sage); }
-
         .form-input option { background: var(--forest); }
 
         .form-submit {
@@ -628,6 +634,9 @@
             grid-template-columns: 2fr 1fr 1fr;
             gap: 60px;
             margin-bottom: 48px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
         }
 
         .footer-brand-name {
@@ -645,7 +654,7 @@
             font-weight: 300;
             color: rgba(245,240,232,0.45);
             line-height: 1.8;
-            max-width: 300px;
+            max-width: 340px;
         }
 
         .footer-heading {
@@ -705,6 +714,8 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
         }
 
         .footer-copy {
@@ -769,12 +780,8 @@
             #services { padding: 72px 24px; }
             .services-grid { grid-template-columns: 1fr 1fr; }
 
-            #gallery { padding: 72px 24px; }
-            .gallery-grid {
-                grid-template-columns: 1fr 1fr;
-                grid-template-rows: repeat(3, 220px);
-            }
-            .gallery-cell:first-child { grid-row: span 1; grid-column: span 2; }
+            #reviews { padding: 72px 24px; }
+            .reviews-grid { grid-template-columns: 1fr; }
 
             #contact { padding: 72px 24px; }
             .contact-grid { grid-template-columns: 1fr; gap: 48px; }
@@ -788,11 +795,6 @@
 
         @media (max-width: 560px) {
             .services-grid { grid-template-columns: 1fr; }
-            .gallery-grid {
-                grid-template-columns: 1fr;
-                grid-template-rows: repeat(4, 220px);
-            }
-            .gallery-cell:first-child { grid-column: span 1; }
             .contact-form { padding: 28px 20px; }
             .hero-actions { flex-direction: column; }
             .btn-primary, .btn-outline { justify-content: center; }
@@ -801,32 +803,31 @@
 </head>
 <body>
 
-<!-- NAV -->
 <nav id="navbar">
-    <a href="#home" class="nav-logo">Sierra's <span>Tree Services</span> LLC</a>
+    <a href="#home" class="nav-logo">Old Time <span>Tree Service</span></a>
     <ul class="nav-links">
+        <li><a href="#mission">About Us</a></li>
         <li><a href="#services">Services</a></li>
-        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a href="tel:2146689013" class="nav-cta">Call Now</a></li>
+        <li><a href="tel:4137992401" class="nav-cta">Call Now</a></li>
     </ul>
     <button class="hamburger" aria-label="Menu">
         <span></span><span></span><span></span>
     </button>
 </nav>
 
-<!-- HERO -->
 <section id="home">
     <div class="hero-img"></div>
     <div class="hero-overlay"></div>
     <div class="hero-content">
-        <p class="hero-eyebrow">Serving the Dallas–Fort Worth Metroplex</p>
-        <h1 class="hero-h1">Rooted in <em>quality.</em><br>Built on trust.</h1>
-        <p class="hero-sub">Family-owned tree care and landscaping done right. No job too big, no job too small — bonded and insured for your peace of mind.</p>
+        <p class="hero-eyebrow">Serving Connecticut & Surrounding Areas</p>
+        <h1 class="hero-h1">Old-fashioned values, <em>new-school</em> techniques.</h1>
+        <p class="hero-sub">From lot clearing to tree removal, we've got your back. Licensed, insured, and ready to work for residential and commercial properties.</p>
         <div class="hero-actions">
-            <a href="#contact" class="btn-primary">
+            <a href="tel:4137992401" class="btn-primary">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.85 3.43A2 2 0 0 1 3.83 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                Free Estimate
+                Call 413-799-2401
             </a>
             <a href="#services" class="btn-outline">
                 Our Services
@@ -836,45 +837,42 @@
     </div>
 </section>
 
-<!-- TRUST BAR -->
 <div class="trust-bar">
     <div class="trust-item">
-        <div class="trust-num">15+</div>
-        <div class="trust-label">Years of Experience</div>
+        <div class="trust-num">5/5</div>
+        <div class="trust-label">Client Rated</div>
     </div>
     <div class="trust-item">
         <div class="trust-num">100%</div>
-        <div class="trust-label">Satisfaction Guaranteed</div>
+        <div class="trust-label">Punctual & Professional</div>
     </div>
     <div class="trust-item">
         <div class="trust-num">✓</div>
-        <div class="trust-label">Bonded & Insured</div>
+        <div class="trust-label">Licensed & Insured</div>
     </div>
     <div class="trust-item">
-        <div class="trust-num">DFW</div>
-        <div class="trust-label">Full Metroplex Coverage</div>
+        <div class="trust-num">CT</div>
+        <div class="trust-label">Locally Based</div>
     </div>
 </div>
 
-<!-- MISSION -->
 <section id="mission">
     <div class="mission-img"></div>
     <div class="mission-text">
-        <p class="section-tag">Who We Are</p>
-        <h2>A Family Business Built on Honest Work</h2>
+        <p class="section-tag">Meet Old Time Tree Service</p>
+        <h2>Forward-Thinking Tree Care</h2>
         <div class="divider-line"></div>
-        <p>Our mission at Sierra's Tree Services LLC is to offer our customers quality work at affordable prices. Everybody deserves the landscape of their dreams without hurting their savings. As a family-owned company, our savings get passed on to you.</p>
+        <p>Led by Mike and his expert crew, Old Time Tree Service significantly raises the bar in the tree service world. We pride ourselves on clear, professional communication and punctuality—things you deserve from your contractor.</p>
         <br>
-        <p>We take pride in our work, which is why we're well known throughout the area. Our trained arborists are equipped to handle all your tree needs — from routine trimming to full removals. No job too big, no job too small. We do it all.</p>
+        <p>We don't just cut trees; we make smart, long-term decisions for your property. Whether you need us to confidently navigate giant rotting pines over a prized garden, or clear an entire lot with our bucket trucks, we bring our best to every job.</p>
     </div>
 </section>
 
-<!-- SERVICES -->
 <section id="services">
     <div class="section-header">
         <p class="section-tag">What We Do</p>
-        <h2>Our Services</h2>
-        <p>Professional care for every stage of your landscape — from the trees above to the ground below.</p>
+        <h2>Professional Tree Services</h2>
+        <p>Fully licensed and insured for both commercial and residential projects across Connecticut and surrounding areas.</p>
     </div>
 
     <div class="services-grid">
@@ -883,93 +881,89 @@
             <span class="service-icon">
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-7"/><path d="M9 9c0 3 .6 6 3 7 2.4-1 3-4 3-7"/><path d="M12 2C8.5 2 5 5 5 10c0 3 1 5 2 6h10c1-1 2-3 2-6 0-5-3.5-8-7-8z"/></svg>
             </span>
-            <div class="service-name">Tree Trimming & Removal</div>
-            <p class="service-desc">Precise, safe trimming and full removals. We promote healthy growth and protect your property from hazardous limbs and dead trees.</p>
+            <div class="service-name">Tree Removal</div>
+            <p class="service-desc">Safely taking down nuisance or hazardous trees. Using advanced climbing techniques and bucket trucks to protect your property and landscaping.</p>
         </div>
         <div class="service-card">
             <div class="service-num">02</div>
             <span class="service-icon">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M2 12h4M18 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
             </span>
-            <div class="service-name">Stump Removal</div>
-            <p class="service-desc">Professional stump grinding that clears your yard completely. Eliminate eyesores and hazards — we leave it clean and ready for replanting.</p>
+            <div class="service-name">Land & Lot Clearing</div>
+            <p class="service-desc">From brush clearing to full lot preparation, we have the heavy machinery and expertise to get your residential or commercial site ready to work.</p>
         </div>
         <div class="service-card">
             <div class="service-num">03</div>
             <span class="service-icon">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M2 12h4M18 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
             </span>
-            <div class="service-name">Fencing</div>
-            <p class="service-desc">Quality fence installation to add privacy, security, and curb appeal. We handle the full job from post to panel.</p>
+            <div class="service-name">Tree Trimming</div>
+            <p class="service-desc">Forward-thinking trimming that opens up your yard while keeping the afternoon shade exactly how you like it. We make smart, long-term decisions.</p>
         </div>
         <div class="service-card">
             <div class="service-num">04</div>
             <span class="service-icon">
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><path d="M8 6l4-4 4 4"/><path d="M2 12h3"/><path d="M19 12h3"/></svg>
             </span>
-            <div class="service-name">Landscaping</div>
-            <p class="service-desc">Garden design, sod installation, mulch, and rock beds. We transform your outdoor space into something you're proud of year-round.</p>
+            <div class="service-name">Commercial & Residential</div>
+            <p class="service-desc">A family-owned business supporting our local community. We exceed expectations and leave your property spotlessly clean after every job.</p>
         </div>
     </div>
 </section>
 
-<!-- GALLERY -->
-<section id="gallery">
+<section id="reviews">
     <div class="section-header">
-        <p class="section-tag">Our Work</p>
-        <h2>Recent Projects</h2>
-        <p>A look at the work we do across the Dallas–Fort Worth area.</p>
+        <p class="section-tag">Client Testimonials</p>
+        <h2>Don't Take Our Word For It</h2>
+        <p>Grateful for awesome clients. We don't take your trust lightly.</p>
     </div>
-    <div class="gallery-grid">
-        <div class="gallery-cell">
-            <img src="https://sierrastreeservicesllc.com/images/treeTrimming/treeTrimming.jpg" alt="Tree trimming work" loading="lazy">
-            <div class="overlay"></div>
+    <div class="reviews-grid">
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"I am not one to write reviews, but I feel the need to give credit where credit is due. I have worked with many tree companies and Mike at Old Time Tree Service has significantly raised the bar. Mike's level of professional communication, and punctuality is something I have not experienced in the tree service world."</p>
+            <div class="review-author">— Satisfied Client</div>
         </div>
-        <div class="gallery-cell">
-            <img src="https://sierrastreeservicesllc.com/images/stumpGrinding/grindingThumbnail.jpg" alt="Stump grinding" loading="lazy">
-            <div class="overlay"></div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"We asked Mike and his team to clear four giant pine trees that were rotting and risking damage to our home. He confidently navigated our demanding requests to avoid our prized garden and plants with patience. Mike even took the time to show our kids techniques and how to tie knots. What a nice guy. Can't recommend OTT enough."</p>
+            <div class="review-author">— Nick</div>
         </div>
-        <div class="gallery-cell">
-            <img src="https://sierrastreeservicesllc.com/images/landscaping/landscapeThumbnail.jpeg" alt="Landscaping" loading="lazy">
-            <div class="overlay"></div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Great job! Punctual, and considerate of neighbors and landscaping. Also, their efficiency and forward thinking shows that this young company has the skills and experience to do the job. They really opened up our small backyard while keeping the afternoon shade just how we like it."</p>
+            <div class="review-author">— Satisfied Client</div>
         </div>
-        <div class="gallery-cell">
-            <img src="https://sierrastreeservicesllc.com/images/fencing/fencingThumbnail.jpeg" alt="Fencing" loading="lazy">
-            <div class="overlay"></div>
-        </div>
-        <div class="gallery-cell">
-            <img src="https://sierrastreeservicesllc.com/images/homePage/estimatePhoto.jpg" alt="Completed job" loading="lazy">
-            <div class="overlay"></div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Mike and his crew exceeded my expectations on the job! They went the extra mile and made sure every detail was addressed and left the property very clean after the job was finished. I highly recommend them for all your tree removal and trimming needs!"</p>
+            <div class="review-author">— Douglas</div>
         </div>
     </div>
 </section>
 
-<!-- CONTACT -->
 <section id="contact">
     <div class="contact-grid">
         <div class="contact-left">
             <p class="section-tag">Get in Touch</p>
-            <h2>Free Estimates, Always.</h2>
-            <p>Call us, email us, or fill out the form. We'll get back to you fast. We serve the entire DFW Metroplex and are ready to get started on your project.</p>
+            <h2>Fast, Free Quotes.</h2>
+            <p>Ready to get to work? Call or DM us today. We proudly serve Stafford Springs, Enfield, Suffield, and surrounding areas in Connecticut and Massachusetts.</p>
             
             <div class="contact-detail">
                 <div class="contact-icon">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.85 3.43A2 2 0 0 1 3.83 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 </div>
                 <div>
-                    <div class="contact-detail-label">Dallas</div>
-                    <a href="tel:2146689013" class="contact-detail-value">214-668-9013</a>
-                    <div class="contact-detail-label" style="margin-top:12px;">Fort Worth</div>
-                    <a href="tel:8173663213" class="contact-detail-value">817-366-3213</a>
+                    <div class="contact-detail-label">Direct Line</div>
+                    <a href="tel:4137992401" class="contact-detail-value">413-799-2401</a>
                 </div>
             </div>
             <div class="contact-detail">
                 <div class="contact-icon">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
                 </div>
                 <div>
-                    <div class="contact-detail-label">Email</div>
-                    <a href="mailto:info@sierrastreeservicesllc.com" class="contact-detail-value">info@sierrastreeservicesllc.com</a>
+                    <div class="contact-detail-label">Instagram</div>
+                    <a href="https://www.instagram.com/old_time_tree_service" target="_blank" class="contact-detail-value">@old_time_tree_service</a>
                 </div>
             </div>
         </div>
@@ -982,19 +976,18 @@
             </div>
             <div class="form-group">
                 <label class="form-label">Phone Number</label>
-                <input type="tel" class="form-input" placeholder="(214) 000-0000">
+                <input type="tel" class="form-input" placeholder="(413) 000-0000">
             </div>
             <div class="form-group">
-                <label class="form-label">Your Address</label>
-                <input type="text" class="form-input" placeholder="123 Main St, Dallas TX">
+                <label class="form-label">Town / City</label>
+                <input type="text" class="form-input" placeholder="Stafford Springs, CT">
             </div>
             <div class="form-group">
                 <label class="form-label">Service Needed</label>
                 <select class="form-input">
                     <option>Tree Trimming / Removal</option>
-                    <option>Stump Grinding</option>
-                    <option>Fencing</option>
-                    <option>Landscaping</option>
+                    <option>Lot Clearing</option>
+                    <option>Commercial Services</option>
                     <option>Other / Not Sure</option>
                 </select>
             </div>
@@ -1007,47 +1000,40 @@
     </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
     <div class="footer-top">
         <div>
-            <div class="footer-brand-name">Sierra's <span>Tree Services</span> LLC</div>
-            <p class="footer-desc">Family-owned tree care, landscaping, stump removal, and fencing services throughout the Dallas–Fort Worth Metroplex. Bonded and insured.</p>
+            <div class="footer-brand-name">Old Time <span>Tree Service</span></div>
+            <p class="footer-desc">Old-fashioned values, new-school techniques. Family-owned and operated tree removal and lot clearing services based in Connecticut. #ctcontractor</p>
             <div class="social-links">
-                <a href="https://m.facebook.com/people/Sierras-Tree-Services-LLC/100078328061034/" class="social-link" aria-label="Facebook" target="_blank">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-                </a>
-                <a href="https://nextdoor.com/pages/sierras-tree-services-llc-carrollton-tx/?init_source=org_pages" class="social-link" aria-label="Nextdoor" target="_blank">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
-                </a>
-                <a href="https://www.tiktok.com/@sierrastreeservices" class="social-link" aria-label="TikTok" target="_blank">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.72a4.85 4.85 0 0 1-1.01-.03z"/></svg>
+                <a href="https://www.instagram.com/old_time_tree_service" class="social-link" aria-label="Instagram" target="_blank">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                 </a>
             </div>
         </div>
         <div>
             <div class="footer-heading">Services</div>
             <ul class="footer-links">
-                <li><a href="#services">Tree Trimming & Removal</a></li>
-                <li><a href="#services">Stump Grinding</a></li>
-                <li><a href="#services">Fencing</a></li>
-                <li><a href="#services">Landscaping</a></li>
+                <li><a href="#services">Tree Removal</a></li>
+                <li><a href="#services">Land & Lot Clearing</a></li>
+                <li><a href="#services">Tree Trimming</a></li>
+                <li><a href="#services">Commercial & Residential</a></li>
             </ul>
         </div>
         <div>
             <div class="footer-heading">Contact</div>
             <ul class="footer-links">
-                <li><a href="tel:2146689013">Dallas: 214-668-9013</a></li>
-                <li><a href="tel:8173663213">Fort Worth: 817-366-3213</a></li>
-                <li><a href="mailto:info@sierrastreeservicesllc.com">info@sierrastreeservicesllc.com</a></li>
+                <li><a href="tel:4137992401">Phone: 413-799-2401</a></li>
+                <li><a href="#contact">Based in CT</a></li>
+                <li><a href="https://www.instagram.com/old_time_tree_service">DM us for fast, free quotes</a></li>
             </ul>
         </div>
     </div>
     <div class="footer-bottom">
-        <p class="footer-copy">© 2024 Sierra's Tree Services LLC. All rights reserved.</p>
+        <p class="footer-copy">© 2026 Old Time Tree Service. All rights reserved.</p>
         <div class="footer-badge">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            Bonded & Insured
+            Licensed & Insured
         </div>
     </div>
 </footer>
